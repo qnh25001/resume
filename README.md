@@ -1,5 +1,3 @@
-# resume
-GSCU5516 Resume W12 Assignment
 # Samuel Parker Howard
 
 <img src="headshot.jpg" alt="Samuel Parker Howard" width="150" />
